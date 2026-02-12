@@ -1,0 +1,11 @@
+TheVale
+/thevale
+2
+172.16.214.20
+8725
+--- ROUTES ---
+DEFAULT 172.16.214.21 8726
+KingsLanding 172.16.214.21 8726
+Targaryen *.*.*.* 0
+Stark *.*.*.* 0
+Dragonstone *.*.*.* 0

@@ -1,0 +1,11 @@
+KingsLanding
+/kingslanding
+3
+172.16.214.21
+8726
+--- ROUTES ---
+DEFAULT 172.16.214.18 8728
+Stark 172.16.214.18 8728
+TheVale 172.16.214.20 8725
+Targaryen 172.16.214.21 8727
+Dragonstone *.*.*.* 0

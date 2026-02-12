@@ -1,0 +1,11 @@
+Stark
+/stark
+1
+172.16.214.18
+8728
+--- ROUTES ---
+DEFAULT *.*.*.* 0
+KingsLanding 172.16.214.21 8726
+Dragonstone 172.16.214.18 8729
+Targaryen *.*.*.* 0
+TheVale *.*.*.* 0
